@@ -7,11 +7,8 @@ const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           <div className="col-span-1 md:col-span-1">
-            <div className="flex items-center space-x-2 mb-6">
-              <div className="w-8 h-8 bg-blue-600 rounded flex items-center justify-center">
-                <i className="fa-solid fa-computer-mouse text-sm"></i>
-              </div>
-              <span className="text-xl font-bold">Smart Solutions Lanka</span>
+            <div className="mb-6">
+              <img src="./logo.png" alt="Smart Solutions Lanka" className="h-11 w-auto rounded-lg" />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed mb-6">
               Leading and trusted provider of comprehensive IT solutions and services in Sri Lanka. Established in 2019.
@@ -73,8 +70,8 @@ const Footer: React.FC = () => {
           </div>
         </div>
         
-        <div className="border-t border-gray-800 mt-16 pt-8 flex flex-col md:row justify-between items-center text-gray-500 text-xs">
-          <p>© 2025 Smart Solutions Lanka Pvt Ltd. All rights reserved.</p>
+        <div className="border-t border-gray-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-xs">
+          <p>© 2026 Smart Solutions Lanka Pvt Ltd. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-white">Privacy Policy</a>
             <a href="#" className="hover:text-white">Terms of Service</a>

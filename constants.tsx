@@ -103,6 +103,72 @@ export const PRODUCTS: Product[] = [
     imageUrl: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800',
     description: 'Intelligent and efficient network power protection.',
     specs: ['1000 Watts / 1500 VA', 'Line Interactive', 'Sine Wave Output']
+  },
+  {
+    id: '13',
+    name: 'USB 3.0 M.2 NVMe / SATA SSD Enclosure',
+    category: 'Accessories',
+    supplier: 'Smart Solutions Lanka',
+    basePrice: 3270,
+    retailPrice: 4250,
+    imageUrl: './products/ssd-enclosure.jpg',
+    description: 'High-speed portable aluminum enclosure for M.2 SSD backups and workstation transfers.',
+    specs: ['USB 3.0 High-Speed', 'M.2 NGFF Support', 'Tool-Free Aluminum Body']
+  },
+  {
+    id: '14',
+    name: '2-Port USB KVM Switcher',
+    category: 'Networking',
+    supplier: 'Smart Solutions Lanka',
+    basePrice: 1920,
+    retailPrice: 2500,
+    imageUrl: './products/kvm-switch.webp',
+    description: 'Share keyboard, mouse, and USB peripherals seamlessly between two workstations.',
+    specs: ['2-Port Push Button', 'Plug & Play', 'Zero External Power Needed']
+  },
+  {
+    id: '15',
+    name: 'Type-C 4-Port USB Hub',
+    category: 'Accessories',
+    supplier: 'Smart Solutions Lanka',
+    basePrice: 1040,
+    retailPrice: 1350,
+    imageUrl: './products/usbc-hub.png',
+    description: 'Compact 4-port USB-C expansion hub built for ultrabooks and modern business laptops.',
+    specs: ['4x USB-A Ports', 'USB-C Upstream', 'Slim Travel Design']
+  },
+  {
+    id: '16',
+    name: '4K HDMI Cable (1.5M – 30M)',
+    category: 'Accessories',
+    supplier: 'Smart Solutions Lanka',
+    basePrice: 850,
+    retailPrice: 1100,
+    imageUrl: './products/hdmi-4k.jpg',
+    description: 'High-bandwidth 4K×2K HDMI cabling available from desktop runs up to 30m conference setups.',
+    specs: ['4K×2K Resolution', '1.5M to 30M Variants', 'Gold-Plated Connectors']
+  },
+  {
+    id: '17',
+    name: 'HDMI Signal Extender',
+    category: 'Networking',
+    supplier: 'Smart Solutions Lanka',
+    basePrice: 1540,
+    retailPrice: 2000,
+    imageUrl: './products/hdmi-extender.webp',
+    description: 'Extend HD/4K video signals cleanly over long office and boardroom cable runs.',
+    specs: ['Full HD / 4K Support', 'Low Latency', 'Plug & Play']
+  },
+  {
+    id: '18',
+    name: 'Kensington-Style Security Laptop Lock',
+    category: 'Accessories',
+    supplier: 'Smart Solutions Lanka',
+    basePrice: 885,
+    retailPrice: 1150,
+    imageUrl: './products/laptop-lock.jpg',
+    description: 'Heavy-duty braided steel cable lock protecting office and retail display laptops.',
+    specs: ['Braided Steel Cable', 'Keyed Cylinder Lock', 'Universal Security Slot']
   }
 ];
 

@@ -22,14 +22,8 @@ const Header: React.FC<HeaderProps> = ({ activeSection, setActiveSection, cartCo
     <nav className="fixed top-0 left-0 right-0 z-50 glass-effect border-b border-gray-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-20">
-          <div className="flex items-center space-x-2 cursor-pointer" onClick={() => setActiveSection('home')}>
-            <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white">
-              <i className="fa-solid fa-computer-mouse text-xl"></i>
-            </div>
-            <div>
-              <span className="text-xl font-bold text-gray-900 block leading-none">Smart Solutions Lanka</span>
-              <span className="text-[10px] tracking-widest text-blue-600 font-semibold uppercase">Your Digital Advantage</span>
-            </div>
+          <div className="flex items-center space-x-3 cursor-pointer" onClick={() => setActiveSection('home')}>
+            <img src="./logo.png" alt="Smart Solutions Lanka" className="h-11 w-auto rounded-lg shadow-sm" />
           </div>
 
           {/* Desktop Nav */}
