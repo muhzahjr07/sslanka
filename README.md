@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Smart Solutions Lanka — IT Solutions Portal & Hardware Store
 
-# Run and deploy your AI Studio app
+Official web portal and hardware e-commerce storefront for **Smart Solutions Lanka (Pvt) Ltd.** (Colombo, Sri Lanka), featuring real localized LKR inventory, AI/catalog hardware recommendations, Enterprise AMC & IT Services, and direct WhatsApp order fulfillment.
 
-This contains everything you need to run your app locally.
+**Live Site:** [muhzahjr07.github.io/sslanka](https://muhzahjr07.github.io/sslanka/)
 
-View your app in AI Studio: https://ai.studio/apps/drive/13M0gzzXzBoKJ4WPvFjqvR6sLI3pvAsg9
+## Key Features
 
-## Run Locally
+- **44 Verified Sri Lankan Hardware SKUs** across Laptops, Networking, Storage & Memory, Monitors & Displays, Peripherals, and Power & Accessories—complete with real product photography and LKR pricing.
+- **Interactive Product Detail Modal & Variant Selection** with warranty/delivery badges, quantity controls, and persistent `localStorage` shopping cart.
+- **Smart Hardware Advisor** supporting Gemini API (`GEMINI_API_KEY`) with a zero-key local catalog recommender fallback tailored to LKR budgets and workloads.
+- **Enterprise IT Services & AMC Tiers** showcasing Managed ITOps, networking/security, cloud/server operations, data recovery, and SLA plans.
+- **WhatsApp Order & Inquiry Checkout** generating formatted order dockets and service inquiries straight to the Colombo sales desk.
+- **Automated GitHub Pages Deployment** via `.github/workflows/deploy-pages.yml`.
 
-**Prerequisites:**  Node.js
+## Local Development
 
+```bash
+npm install
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
